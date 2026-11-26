@@ -5,13 +5,19 @@
 
 Hi, I'm Cassandra. I've made the occasional name for myself.
 
-## I primarily work with
+### I primarily work with
+
+- Golang
+- Kubernetes
+- [Talos Linux](https://github.com/siderolabs/talos)
+- Infrastructure automation tooling (Nix, OpenTofu/Terraform, etc)
+
+### I begrudgingly know
 
 - Python
-- Golang
-- Infrastructure automation tooling (Terraform, Ansible, Nix, etc)
 
-## You may know me from
+### You may know me from
 
+- [The RTL Talos operator](https://git.sapphiccode.net/SapphicCode/talos-operator)
 - The Discord API / bot scene, 2016-2018
 - way too many sideprojects I've put my name on
